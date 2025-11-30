@@ -1,0 +1,39 @@
+# -----------------------------------------------------------------------------
+# Dependency and Environment Files
+# -----------------------------------------------------------------------------
+# Python virtual environment (Crucial to ignore this!)
+.venv/
+env/
+venv/
+*.pyc
+__pycache__/
+
+# Dependencies managed by pip (don't commit installation logs)
+*.egg-info/
+.installed.cfg
+
+# -----------------------------------------------------------------------------
+# Logs and Temporary Files
+# -----------------------------------------------------------------------------
+# Logs folder created in the previous steps
+/logs/
+
+# General logs
+*.log
+.DS_Store # Mac system files
+Thumbs.db # Windows system files
+
+# -----------------------------------------------------------------------------
+# Database and Storage Files
+# -----------------------------------------------------------------------------
+# SQLite database files (if you are using SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# -----------------------------------------------------------------------------
+# Secrets and Credentials (CRUCIAL!)
+# -----------------------------------------------------------------------------
+# Environment files (which may contain passwords, keys, or secrets)
+.env
+.env.*
